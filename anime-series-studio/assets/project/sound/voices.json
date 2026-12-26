@@ -1,0 +1,910 @@
+{
+"voicevox": {
+"0": {
+"file": "0.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "sweet",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"1": {
+"file": "0.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "sweet",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"2": {
+"file": "0.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"3": {
+"file": "0.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"4": {
+"file": "0.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "low, close",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"5": {
+"file": "0.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "low, close",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"6": {
+"file": "0.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "sharp",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"7": {
+"file": "0.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "sharp",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"8": {
+"file": "0.vvm",
+"who": "Kasukabe Tsumugi",
+"credit": "VOICEVOX:春日部つむぎ",
+"style": "normal",
+"terms": "https://tsumugi-official.studio.site/rule"
+},
+"9": {
+"file": "3.vvm",
+"who": "Namine Ritsu",
+"credit": "VOICEVOX:波音リツ",
+"style": "normal",
+"terms": "http://canon-voice.com/kiyaku.html"
+},
+"10": {
+"file": "0.vvm",
+"who": "Amehare Hau",
+"credit": "VOICEVOX:雨晴はう",
+"style": "normal",
+"terms": "https://amehau.com/?page_id=225"
+},
+"11": {
+"file": "4.vvm",
+"who": "Kurono Takehiro",
+"credit": "VOICEVOX:玄野武宏",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"12": {
+"file": "9.vvm",
+"who": "Shirakami Kotaro",
+"credit": "VOICEVOX:白上虎太郎",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"13": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"14": {
+"file": "1.vvm",
+"who": "Meimei Himari",
+"credit": "VOICEVOX:冥鳴ひまり",
+"style": "normal",
+"terms": "https://meimeihimari.wixsite.com/himari/terms-of-use"
+},
+"15": {
+"file": "2.vvm",
+"who": "Kyushu Sora",
+"credit": "VOICEVOX:九州そら",
+"style": "sweet",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"16": {
+"file": "2.vvm",
+"who": "Kyushu Sora",
+"credit": "VOICEVOX:九州そら",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"17": {
+"file": "2.vvm",
+"who": "Kyushu Sora",
+"credit": "VOICEVOX:九州そら",
+"style": "low, close",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"18": {
+"file": "2.vvm",
+"who": "Kyushu Sora",
+"credit": "VOICEVOX:九州そら",
+"style": "sharp",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"19": {
+"file": "5.vvm",
+"who": "Kyushu Sora",
+"credit": "VOICEVOX:九州そら",
+"style": "whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"20": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "normal",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"21": {
+"file": "4.vvm",
+"who": "Kenzaki Mesuo",
+"credit": "VOICEVOX:剣崎雌雄",
+"style": "normal",
+"terms": "https://frontier.creatia.cc/fanclubs/413/posts/4507"
+},
+"22": {
+"file": "5.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"23": {
+"file": "8.vvm",
+"who": "WhiteCUL",
+"credit": "VOICEVOX:WhiteCUL",
+"style": "normal",
+"terms": "https://www.whitecul.net/guideline"
+},
+"24": {
+"file": "8.vvm",
+"who": "WhiteCUL",
+"credit": "VOICEVOX:WhiteCUL",
+"style": "happy",
+"terms": "https://www.whitecul.net/guideline"
+},
+"25": {
+"file": "8.vvm",
+"who": "WhiteCUL",
+"credit": "VOICEVOX:WhiteCUL",
+"style": "sad",
+"terms": "https://www.whitecul.net/guideline"
+},
+"26": {
+"file": "8.vvm",
+"who": "WhiteCUL",
+"credit": "VOICEVOX:WhiteCUL",
+"style": "crying",
+"terms": "https://www.whitecul.net/guideline"
+},
+"27": {
+"file": "7.vvm",
+"who": "Goki",
+"credit": "VOICEVOX:後鬼",
+"style": "human",
+"terms": "https://ついなちゃん.com/voicevox_terms/",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"28": {
+"file": "7.vvm",
+"who": "Goki",
+"credit": "VOICEVOX:後鬼",
+"style": "toy",
+"terms": "https://ついなちゃん.com/voicevox_terms/",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"29": {
+"file": "6.vvm",
+"who": "No.7",
+"credit": "VOICEVOX:No.7",
+"style": "normal",
+"terms": "https://voiceseven.com/#j0200"
+},
+"30": {
+"file": "6.vvm",
+"who": "No.7",
+"credit": "VOICEVOX:No.7",
+"style": "announcer",
+"terms": "https://voiceseven.com/#j0200"
+},
+"31": {
+"file": "6.vvm",
+"who": "No.7",
+"credit": "VOICEVOX:No.7",
+"style": "story reading",
+"terms": "https://voiceseven.com/#j0200"
+},
+"32": {
+"file": "9.vvm",
+"who": "Shirakami Kotaro",
+"credit": "VOICEVOX:白上虎太郎",
+"style": "joyful",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"33": {
+"file": "9.vvm",
+"who": "Shirakami Kotaro",
+"credit": "VOICEVOX:白上虎太郎",
+"style": "scared",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"34": {
+"file": "9.vvm",
+"who": "Shirakami Kotaro",
+"credit": "VOICEVOX:白上虎太郎",
+"style": "angry",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"35": {
+"file": "9.vvm",
+"who": "Shirakami Kotaro",
+"credit": "VOICEVOX:白上虎太郎",
+"style": "crying",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"36": {
+"file": "5.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"37": {
+"file": "5.vvm",
+"who": "Shikoku Metan",
+"credit": "VOICEVOX:四国めたん",
+"style": "quiet whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"38": {
+"file": "5.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "quiet whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"39": {
+"file": "10.vvm",
+"who": "Kurono Takehiro",
+"credit": "VOICEVOX:玄野武宏",
+"style": "joy",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"40": {
+"file": "10.vvm",
+"who": "Kurono Takehiro",
+"credit": "VOICEVOX:玄野武宏",
+"style": "angry",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"41": {
+"file": "10.vvm",
+"who": "Kurono Takehiro",
+"credit": "VOICEVOX:玄野武宏",
+"style": "sad",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"42": {
+"file": "10.vvm",
+"who": "Chibi-shiki Jii",
+"credit": "VOICEVOX:ちび式じい",
+"style": "normal",
+"terms": "https://docs.google.com/presentation/d/1AcD8zXkfzKFf2ertHwWRwJuQXjNnijMxhz7AJzEkaI4"
+},
+"43": {
+"file": "11.vvm",
+"who": "Ouka Miko",
+"credit": "VOICEVOX:櫻歌ミコ",
+"style": "normal",
+"terms": "https://voicevox35miko.studio.site/rule"
+},
+"44": {
+"file": "11.vvm",
+"who": "Ouka Miko",
+"credit": "VOICEVOX:櫻歌ミコ",
+"style": "second form",
+"terms": "https://voicevox35miko.studio.site/rule"
+},
+"45": {
+"file": "11.vvm",
+"who": "Ouka Miko",
+"credit": "VOICEVOX:櫻歌ミコ",
+"style": "child",
+"terms": "https://voicevox35miko.studio.site/rule"
+},
+"46": {
+"file": "15.vvm",
+"who": "Sayo",
+"credit": "VOICEVOX:小夜/SAYO",
+"style": "normal",
+"terms": "https://316soramegu.wixsite.com/sayo-official/guideline"
+},
+"47": {
+"file": "11.vvm",
+"who": "Nurse Robo Type T",
+"credit": "VOICEVOX:ナースロボ＿タイプＴ",
+"style": "normal",
+"terms": "https://www.krnr.top/rules"
+},
+"48": {
+"file": "11.vvm",
+"who": "Nurse Robo Type T",
+"credit": "VOICEVOX:ナースロボ＿タイプＴ",
+"style": "relaxed",
+"terms": "https://www.krnr.top/rules"
+},
+"49": {
+"file": "11.vvm",
+"who": "Nurse Robo Type T",
+"credit": "VOICEVOX:ナースロボ＿タイプＴ",
+"style": "fear",
+"terms": "https://www.krnr.top/rules"
+},
+"50": {
+"file": "11.vvm",
+"who": "Nurse Robo Type T",
+"credit": "VOICEVOX:ナースロボ＿タイプＴ",
+"style": "secret talk",
+"terms": "https://www.krnr.top/rules"
+},
+"51": {
+"file": "12.vvm",
+"who": "Holy Knight Benizakura",
+"credit": "VOICEVOX:†聖騎士 紅桜†",
+"style": "normal",
+"terms": "https://commons.nicovideo.jp/material/nc296132"
+},
+"52": {
+"file": "12.vvm",
+"who": "Suzumatsu Akashi",
+"credit": "VOICEVOX:雀松朱司",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"53": {
+"file": "12.vvm",
+"who": "Kigashima Sourin",
+"credit": "VOICEVOX:麒ヶ島宗麟",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"54": {
+"file": "13.vvm",
+"who": "Haruka Nana",
+"credit": "VOICEVOX:春歌ナナ",
+"style": "normal",
+"terms": "https://nanahira.jp/haruka_nana/guideline.html"
+},
+"55": {
+"file": "13.vvm",
+"who": "Nekotsuka Al",
+"credit": "VOICEVOX:猫使アル",
+"style": "normal",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"56": {
+"file": "13.vvm",
+"who": "Nekotsuka Al",
+"credit": "VOICEVOX:猫使アル",
+"style": "calm",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"57": {
+"file": "13.vvm",
+"who": "Nekotsuka Al",
+"credit": "VOICEVOX:猫使アル",
+"style": "excited",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"58": {
+"file": "13.vvm",
+"who": "Nekotsuka Bii",
+"credit": "VOICEVOX:猫使ビィ",
+"style": "normal",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"59": {
+"file": "13.vvm",
+"who": "Nekotsuka Bii",
+"credit": "VOICEVOX:猫使ビィ",
+"style": "calm",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"60": {
+"file": "13.vvm",
+"who": "Nekotsuka Bii",
+"credit": "VOICEVOX:猫使ビィ",
+"style": "shy",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"61": {
+"file": "3.vvm",
+"who": "Chugoku Usagi",
+"credit": "VOICEVOX:中国うさぎ",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"62": {
+"file": "3.vvm",
+"who": "Chugoku Usagi",
+"credit": "VOICEVOX:中国うさぎ",
+"style": "surprised",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"63": {
+"file": "3.vvm",
+"who": "Chugoku Usagi",
+"credit": "VOICEVOX:中国うさぎ",
+"style": "scared",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"64": {
+"file": "3.vvm",
+"who": "Chugoku Usagi",
+"credit": "VOICEVOX:中国うさぎ",
+"style": "worn out",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"65": {
+"file": "3.vvm",
+"who": "Namine Ritsu",
+"credit": "VOICEVOX:波音リツ",
+"style": "queen",
+"terms": "http://canon-voice.com/kiyaku.html"
+},
+"66": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "low, close",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"67": {
+"file": "14.vvm",
+"who": "Kurita Maron",
+"credit": "VOICEVOX:栗田まろん",
+"style": "normal",
+"terms": "https://aivoice.jp/character/maron/"
+},
+"68": {
+"file": "14.vvm",
+"who": "Aierutan",
+"credit": "VOICEVOX:あいえるたん",
+"style": "normal",
+"terms": "https://www.infiniteloop.co.jp/special/iltan/terms/"
+},
+"69": {
+"file": "14.vvm",
+"who": "Manbetsu Hanamaru",
+"credit": "VOICEVOX:満別花丸",
+"style": "normal",
+"terms": "https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule"
+},
+"70": {
+"file": "14.vvm",
+"who": "Manbetsu Hanamaru",
+"credit": "VOICEVOX:満別花丸",
+"style": "energetic",
+"terms": "https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule"
+},
+"71": {
+"file": "14.vvm",
+"who": "Manbetsu Hanamaru",
+"credit": "VOICEVOX:満別花丸",
+"style": "whisper",
+"terms": "https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule"
+},
+"72": {
+"file": "14.vvm",
+"who": "Manbetsu Hanamaru",
+"credit": "VOICEVOX:満別花丸",
+"style": "cute act",
+"terms": "https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule"
+},
+"73": {
+"file": "14.vvm",
+"who": "Manbetsu Hanamaru",
+"credit": "VOICEVOX:満別花丸",
+"style": "boy",
+"terms": "https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule"
+},
+"74": {
+"file": "14.vvm",
+"who": "Kotoyomi Nia",
+"credit": "VOICEVOX:琴詠ニア",
+"style": "normal",
+"terms": "https://commons.nicovideo.jp/works/nc315435"
+},
+"75": {
+"file": "15.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "worn out",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"76": {
+"file": "15.vvm",
+"who": "Zundamon",
+"credit": "VOICEVOX:ずんだもん",
+"style": "near tears",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"77": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "crying",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"78": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "angry",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"79": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "joy",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"80": {
+"file": "15.vvm",
+"who": "Mochiko-san",
+"credit": "VOICEVOX:もち子(cv 明日葉よもぎ)",
+"style": "relaxed",
+"terms": "https://vtubermochio.wixsite.com/mochizora/利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"81": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "hot-blooded",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"82": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "dark, annoyed",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"83": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "joy",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"84": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "gentle",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"85": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "sad",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"86": {
+"file": "15.vvm",
+"who": "Aoyama Ryusei",
+"credit": "VOICEVOX:青山龍星",
+"style": "whisper",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"87": {
+"file": "16.vvm",
+"who": "Goki",
+"credit": "VOICEVOX:後鬼",
+"style": "human, angry",
+"terms": "https://ついなちゃん.com/voicevox_terms/",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"88": {
+"file": "16.vvm",
+"who": "Goki",
+"credit": "VOICEVOX:後鬼",
+"style": "demon",
+"terms": "https://ついなちゃん.com/voicevox_terms/",
+"company": "A company must ask the voice owner first. One person making their own videos only needs the credit."
+},
+"89": {
+"file": "17.vvm",
+"who": "Voidoll",
+"credit": "VOICEVOX:Voidoll(CV:丹下桜)",
+"style": "normal",
+"terms": "https://blog.nicovideo.jp/niconews/224589.html"
+},
+"90": {
+"file": "18.vvm",
+"who": "Zonko",
+"credit": "VOICEVOX:ぞん子",
+"style": "normal",
+"terms": "https://zonko.zone-energy.jp/guideline"
+},
+"91": {
+"file": "18.vvm",
+"who": "Zonko",
+"credit": "VOICEVOX:ぞん子",
+"style": "sleepy",
+"terms": "https://zonko.zone-energy.jp/guideline"
+},
+"92": {
+"file": "18.vvm",
+"who": "Zonko",
+"credit": "VOICEVOX:ぞん子",
+"style": "awake, strong",
+"terms": "https://zonko.zone-energy.jp/guideline"
+},
+"93": {
+"file": "18.vvm",
+"who": "Zonko",
+"credit": "VOICEVOX:ぞん子",
+"style": "commentator",
+"terms": "https://zonko.zone-energy.jp/guideline"
+},
+"94": {
+"file": "18.vvm",
+"who": "Chubu Tsurugi",
+"credit": "VOICEVOX:中部つるぎ",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"95": {
+"file": "18.vvm",
+"who": "Chubu Tsurugi",
+"credit": "VOICEVOX:中部つるぎ",
+"style": "angry",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"96": {
+"file": "18.vvm",
+"who": "Chubu Tsurugi",
+"credit": "VOICEVOX:中部つるぎ",
+"style": "quiet whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"97": {
+"file": "18.vvm",
+"who": "Chubu Tsurugi",
+"credit": "VOICEVOX:中部つるぎ",
+"style": "nervous",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"98": {
+"file": "18.vvm",
+"who": "Chubu Tsurugi",
+"credit": "VOICEVOX:中部つるぎ",
+"style": "defeated",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"99": {
+"file": "19.vvm",
+"who": "Rito",
+"credit": "VOICEVOX:離途",
+"style": "normal",
+"terms": "https://litmus9.com/#/voicebank#rules"
+},
+"100": {
+"file": "19.vvm",
+"who": "Kurosawa Kohaku",
+"credit": "VOICEVOX:黒沢冴白",
+"style": "normal",
+"terms": "https://www.virvoxproject.com/voicevoxの利用規約"
+},
+"101": {
+"file": "19.vvm",
+"who": "Rito",
+"credit": "VOICEVOX:離途",
+"style": "serious",
+"terms": "https://litmus9.com/#/voicebank#rules"
+},
+"102": {
+"file": "20.vvm",
+"who": "Yurei-chan",
+"credit": "VOICEVOX:ユーレイちゃん(CV:神崎零)",
+"style": "normal",
+"terms": "https://u-stella.co.jp/voicevox-ure-chan-tucumo-terms-of-use/"
+},
+"103": {
+"file": "20.vvm",
+"who": "Yurei-chan",
+"credit": "VOICEVOX:ユーレイちゃん(CV:神崎零)",
+"style": "sweet",
+"terms": "https://u-stella.co.jp/voicevox-ure-chan-tucumo-terms-of-use/"
+},
+"104": {
+"file": "20.vvm",
+"who": "Yurei-chan",
+"credit": "VOICEVOX:ユーレイちゃん(CV:神崎零)",
+"style": "sorrow",
+"terms": "https://u-stella.co.jp/voicevox-ure-chan-tucumo-terms-of-use/"
+},
+"105": {
+"file": "20.vvm",
+"who": "Yurei-chan",
+"credit": "VOICEVOX:ユーレイちゃん(CV:神崎零)",
+"style": "whisper",
+"terms": "https://u-stella.co.jp/voicevox-ure-chan-tucumo-terms-of-use/"
+},
+"106": {
+"file": "20.vvm",
+"who": "Yurei-chan",
+"credit": "VOICEVOX:ユーレイちゃん(CV:神崎零)",
+"style": "Tsukumo-chan",
+"terms": "https://u-stella.co.jp/voicevox-ure-chan-tucumo-terms-of-use/"
+},
+"107": {
+"file": "21.vvm",
+"who": "Tohoku Zunko",
+"credit": "VOICEVOX:東北ずん子",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"108": {
+"file": "21.vvm",
+"who": "Tohoku Kiritan",
+"credit": "VOICEVOX:東北きりたん",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"109": {
+"file": "21.vvm",
+"who": "Tohoku Itako",
+"credit": "VOICEVOX:東北イタコ",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"110": {
+"file": "21.vvm",
+"who": "Nekotsuka Al",
+"credit": "VOICEVOX:猫使アル",
+"style": "strong",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"111": {
+"file": "21.vvm",
+"who": "Nekotsuka Al",
+"credit": "VOICEVOX:猫使アル",
+"style": "worn out",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"112": {
+"file": "21.vvm",
+"who": "Nekotsuka Bii",
+"credit": "VOICEVOX:猫使ビィ",
+"style": "strong",
+"terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約"
+},
+"113": {
+"file": "22.vvm",
+"who": "Ankomon",
+"credit": "VOICEVOX:あんこもん",
+"style": "normal",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"114": {
+"file": "22.vvm",
+"who": "Ankomon",
+"credit": "VOICEVOX:あんこもん",
+"style": "strong",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"115": {
+"file": "22.vvm",
+"who": "Ankomon",
+"credit": "VOICEVOX:あんこもん",
+"style": "weak",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"116": {
+"file": "22.vvm",
+"who": "Ankomon",
+"credit": "VOICEVOX:あんこもん",
+"style": "tired",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"117": {
+"file": "23.vvm",
+"who": "Ankomon",
+"credit": "VOICEVOX:あんこもん",
+"style": "whisper",
+"terms": "https://zunko.jp/con_ongen_kiyaku.html"
+},
+"118": {
+"file": "24.vvm",
+"who": "Yogatari Tobari",
+"credit": "VOICEVOX:夜語トバリ",
+"style": "normal",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"119": {
+"file": "24.vvm",
+"who": "Yogatari Tobari",
+"credit": "VOICEVOX:夜語トバリ",
+"style": "bright",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"120": {
+"file": "24.vvm",
+"who": "Yogatari Tobari",
+"credit": "VOICEVOX:夜語トバリ",
+"style": "sorrow",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"121": {
+"file": "24.vvm",
+"who": "Yogatari Tobari",
+"credit": "VOICEVOX:夜語トバリ",
+"style": "fed up",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"122": {
+"file": "24.vvm",
+"who": "Akatsuki Mitama",
+"credit": "VOICEVOX:暁記ミタマ",
+"style": "normal",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"123": {
+"file": "24.vvm",
+"who": "Akatsuki Mitama",
+"credit": "VOICEVOX:暁記ミタマ",
+"style": "angry",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"124": {
+"file": "24.vvm",
+"who": "Akatsuki Mitama",
+"credit": "VOICEVOX:暁記ミタマ",
+"style": "sorrow",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"125": {
+"file": "24.vvm",
+"who": "Akatsuki Mitama",
+"credit": "VOICEVOX:暁記ミタマ",
+"style": "whisper",
+"terms": "https://yogataritobari.studio.site/#rules"
+},
+"126": {
+"file": "24.vvm",
+"who": "Satoishi Yuka",
+"credit": "VOICEVOX:里石ユカ（つぼみ）",
+"style": "bud",
+"terms": "https://satoishiyuka.wixsite.com/satoishi/kiyaku"
+}
+}
+}

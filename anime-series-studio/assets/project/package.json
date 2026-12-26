@@ -1,0 +1,19 @@
+{
+ "name": "anime-episode",
+ "version": "1.0.0",
+ "private": true,
+ "type": "module",
+ "description": "One episode of a code-made 3D anime series",
+ "dependencies": {
+  "@fontsource/cinzel": "6.0.0",
+  "@fontsource/nunito": "6.0.0",
+  "@fontsource/reggae-one": "6.0.0",
+  "@fontsource/shippori-mincho-b1": "6.0.0",
+  "@fontsource/yuji-boku": "6.0.0",
+  "@fontsource/yuji-syuku": "6.0.0",
+  "@fontsource/zen-maru-gothic": "6.0.0",
+  "@pixiv/three-vrm": "3.7.0",
+  "esbuild": "0.28.2",
+  "three": "0.180.0"
+ }
+}

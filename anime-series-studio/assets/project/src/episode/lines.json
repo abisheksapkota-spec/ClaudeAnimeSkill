@@ -1,0 +1,5 @@
+[
+ {"id":"m1","who":"mio","shot":"meet","at":0.35,"say":"先生、今日こそ、一本とります！","top":"先生、今日こそ一本取ります！","en":"Master, today I will land one hit!","style":8,"speed":1.12,"intonation":1.2},
+ {"id":"r1","who":"ren","shot":"smile","at":0.35,"say":"いいよ。おいで。","top":"いいよ。おいで。","en":"All right. Come.","style":11,"speed":0.95},
+ {"id":"m2","who":"mio","shot":"after","at":0.55,"say":"もう一回！","top":"もう一回！","en":"One more time!","style":8,"speed":1.1,"intonation":1.3}
+]
