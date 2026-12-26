@@ -1,7 +1,2 @@
-
-node_modules/
-assets/
-out/
-voice/*.wav
-thumb/*.jpg
-__pycache__/
+# Auto detect text files and perform LF normalization
+* text=auto
